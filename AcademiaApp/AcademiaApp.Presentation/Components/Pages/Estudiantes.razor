@@ -1,0 +1,60 @@
+﻿@using AcademiaApp.Models
+@using AcademiaApp.Business
+@page "/estudiantes"
+@inject EstudianteService estudianteService
+@inject CarreraService carreraService
+
+<h3>Registrar Estudiante</h3>
+
+<input @bind="nuevoEstudiante.Nombre" placeholder="Nombre del estudiante" />
+<input @bind="nuevoEstudiante.Carnet" placeholder="Carnet" />
+
+<select @bind="nuevoEstudiante.CarreraId">
+    <option value="">Seleccione una carrera</option>
+    @foreach (var c in carreras)
+    {
+        <option value="@c.Id">@c.Nombre</option>
+    }
+</select>
+
+<button @onclick="GuardarEstudiante">Guardar</button>
+
+<h4>Listado de Estudiantes</h4>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Carnet</th>
+            <th>Carrera</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var e in estudiantes)
+        {
+            <tr>
+                <td>@e.Nombre</td>
+                <td>@e.Carnet</td>
+                <td>@e.Carrera?.Nombre</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private Estudiante nuevoEstudiante = new();
+    private List<Estudiante> estudiantes = new();
+    private List<Carrera> carreras = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        carreras = await carreraService.GetAllAsync();
+        estudiantes = await estudianteService.GetAllAsync();
+    }
+
+    private async Task GuardarEstudiante()
+    {
+        await estudianteService.AddAsync(nuevoEstudiante);
+        nuevoEstudiante = new Estudiante();
+        estudiantes = await estudianteService.GetAllAsync();
+    }
+}

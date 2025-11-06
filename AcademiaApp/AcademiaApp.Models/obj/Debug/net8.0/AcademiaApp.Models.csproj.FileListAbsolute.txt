@@ -1,0 +1,11 @@
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\bin\Debug\net8.0\AcademiaApp.Models.deps.json
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\bin\Debug\net8.0\AcademiaApp.Models.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\bin\Debug\net8.0\AcademiaApp.Models.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\obj\Debug\net8.0\AcademiaApp.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\obj\Debug\net8.0\AcademiaApp.Models.AssemblyInfoInputs.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\obj\Debug\net8.0\AcademiaApp.Models.AssemblyInfo.cs
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\obj\Debug\net8.0\AcademiaApp.Models.csproj.CoreCompileInputs.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\obj\Debug\net8.0\AcademiaApp.Models.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\obj\Debug\net8.0\refint\AcademiaApp.Models.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\obj\Debug\net8.0\AcademiaApp.Models.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Models\obj\Debug\net8.0\ref\AcademiaApp.Models.dll

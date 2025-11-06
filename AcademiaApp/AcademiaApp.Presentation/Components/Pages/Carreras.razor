@@ -1,0 +1,35 @@
+﻿@using AcademiaApp.Models
+@using AcademiaApp.Business
+@page "/carreras"
+@inject CarreraService carreraService
+
+<h3>Registrar Carrera</h3>
+
+<input @bind="nuevaCarrera.Nombre" placeholder="Nombre de la carrera" />
+<button @onclick="GuardarCarrera">Guardar</button>
+
+<h4>Listado de Carreras</h4>
+<ul>
+    @foreach (var c in carreras)
+    {
+        <li>@c.Nombre</li>
+    }
+</ul>
+
+@code {
+    private Carrera nuevaCarrera = new();
+    private List<Carrera> carreras = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        carreras = await carreraService.GetAllAsync();
+    }
+
+    private async Task GuardarCarrera()
+    {
+        await carreraService.AddAsync(nuevaCarrera);
+        nuevaCarrera = new Carrera();
+        carreras = await carreraService.GetAllAsync();
+    }
+}
+

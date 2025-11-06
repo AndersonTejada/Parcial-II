@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|solutionrelative:academiaapp.presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.presentation\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|solutionrelative:academiaapp.presentation\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.presentation\\components\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|solutionrelative:academiaapp.presentation\\components\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004D46-0CD9-4B3C-8354-402002C48640}|AcademiaApp.Data\\AcademiaApp.Data.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.data\\academiaapp.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C4004D46-0CD9-4B3C-8354-402002C48640}|AcademiaApp.Data\\AcademiaApp.Data.csproj|solutionrelative:academiaapp.data\\academiaapp.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.presentation\\components\\pages\\estudiantes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|solutionrelative:academiaapp.presentation\\components\\pages\\estudiantes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.presentation\\components\\pages\\carreras.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|solutionrelative:academiaapp.presentation\\components\\pages\\carreras.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1F5872-95D1-463D-BC1A-9A246DA0092E}|AcademiaApp.Business\\AcademiaApp.Business.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.business\\estudianteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1F5872-95D1-463D-BC1A-9A246DA0092E}|AcademiaApp.Business\\AcademiaApp.Business.csproj|solutionrelative:academiaapp.business\\estudianteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E1F5872-95D1-463D-BC1A-9A246DA0092E}|AcademiaApp.Business\\AcademiaApp.Business.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.business\\carreraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1F5872-95D1-463D-BC1A-9A246DA0092E}|AcademiaApp.Business\\AcademiaApp.Business.csproj|solutionrelative:academiaapp.business\\carreraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004D46-0CD9-4B3C-8354-402002C48640}|AcademiaApp.Data\\AcademiaApp.Data.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.data\\migrations\\20251106182934_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004D46-0CD9-4B3C-8354-402002C48640}|AcademiaApp.Data\\AcademiaApp.Data.csproj|solutionrelative:academiaapp.data\\migrations\\20251106182934_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004D46-0CD9-4B3C-8354-402002C48640}|AcademiaApp.Data\\AcademiaApp.Data.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004D46-0CD9-4B3C-8354-402002C48640}|AcademiaApp.Data\\AcademiaApp.Data.csproj|solutionrelative:academiaapp.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004D46-0CD9-4B3C-8354-402002C48640}|AcademiaApp.Data\\AcademiaApp.Data.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004D46-0CD9-4B3C-8354-402002C48640}|AcademiaApp.Data\\AcademiaApp.Data.csproj|solutionrelative:academiaapp.data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{56697437-8B43-41BC-8E2B-DD4493A2C465}|AcademiaApp.Presentation\\AcademiaApp.Presentation.csproj|solutionrelative:academiaapp.presentation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E1095B-584F-4DF1-8BBC-7EB404A4E320}|AcademiaApp.Models\\AcademiaApp.Models.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.models\\carrera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E1095B-584F-4DF1-8BBC-7EB404A4E320}|AcademiaApp.Models\\AcademiaApp.Models.csproj|solutionrelative:academiaapp.models\\carrera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E1095B-584F-4DF1-8BBC-7EB404A4E320}|AcademiaApp.Models\\AcademiaApp.Models.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\parcial ii\\academiaapp\\academiaapp.models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E1095B-584F-4DF1-8BBC-7EB404A4E320}|AcademiaApp.Models\\AcademiaApp.Models.csproj|solutionrelative:academiaapp.models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Components\\App.razor",
+              "RelativeDocumentMoniker": "AcademiaApp.Presentation\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Components\\App.razor",
+              "RelativeToolTip": "AcademiaApp.Presentation\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:58:45.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Host.cshtml",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Components\\Pages\\_Host.cshtml",
+              "RelativeDocumentMoniker": "AcademiaApp.Presentation\\Components\\Pages\\_Host.cshtml",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Components\\Pages\\_Host.cshtml",
+              "RelativeToolTip": "AcademiaApp.Presentation\\Components\\Pages\\_Host.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:49:24.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "AcademiaApp.Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Program.cs",
+              "RelativeToolTip": "AcademiaApp.Presentation\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:35:30.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Estudiantes.razor",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Components\\Pages\\Estudiantes.razor",
+              "RelativeDocumentMoniker": "AcademiaApp.Presentation\\Components\\Pages\\Estudiantes.razor",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Components\\Pages\\Estudiantes.razor",
+              "RelativeToolTip": "AcademiaApp.Presentation\\Components\\Pages\\Estudiantes.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:40:21.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Carreras.razor",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Components\\Pages\\Carreras.razor",
+              "RelativeDocumentMoniker": "AcademiaApp.Presentation\\Components\\Pages\\Carreras.razor",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\Components\\Pages\\Carreras.razor",
+              "RelativeToolTip": "AcademiaApp.Presentation\\Components\\Pages\\Carreras.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T18:38:37.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EstudianteService.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Business\\EstudianteService.cs",
+              "RelativeDocumentMoniker": "AcademiaApp.Business\\EstudianteService.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Business\\EstudianteService.cs",
+              "RelativeToolTip": "AcademiaApp.Business\\EstudianteService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:33:54.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarreraService.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Business\\CarreraService.cs",
+              "RelativeDocumentMoniker": "AcademiaApp.Business\\CarreraService.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Business\\CarreraService.cs",
+              "RelativeToolTip": "AcademiaApp.Business\\CarreraService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:33:02.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AcademiaApp.Data",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Data\\AcademiaApp.Data.csproj",
+              "RelativeDocumentMoniker": "AcademiaApp.Data\\AcademiaApp.Data.csproj",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Data\\AcademiaApp.Data.csproj",
+              "RelativeToolTip": "AcademiaApp.Data\\AcademiaApp.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T18:20:38.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251106182934_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Data\\Migrations\\20251106182934_InitialCreate.cs",
+              "RelativeDocumentMoniker": "AcademiaApp.Data\\Migrations\\20251106182934_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Data\\Migrations\\20251106182934_InitialCreate.cs",
+              "RelativeToolTip": "AcademiaApp.Data\\Migrations\\20251106182934_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:29:35.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "AcademiaApp.Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "AcademiaApp.Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwAwAAACbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:25:24.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\appsettings.json",
+              "RelativeDocumentMoniker": "AcademiaApp.Presentation\\appsettings.json",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Presentation\\appsettings.json",
+              "RelativeToolTip": "AcademiaApp.Presentation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T18:16:41.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AcademiaApp.Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Data\\AppDbContext.cs",
+              "RelativeToolTip": "AcademiaApp.Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:15:31.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "AcademiaApp.Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Models\\Estudiante.cs",
+              "RelativeToolTip": "AcademiaApp.Models\\Estudiante.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:14:35.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Carrera.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Models\\Carrera.cs",
+              "RelativeDocumentMoniker": "AcademiaApp.Models\\Carrera.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Parcial II\\AcademiaApp\\AcademiaApp.Models\\Carrera.cs",
+              "RelativeToolTip": "AcademiaApp.Models\\Carrera.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:14:23.064Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

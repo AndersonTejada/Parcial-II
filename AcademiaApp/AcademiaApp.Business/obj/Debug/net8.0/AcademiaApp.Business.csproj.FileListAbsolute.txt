@@ -1,0 +1,17 @@
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\bin\Debug\net8.0\AcademiaApp.Business.deps.json
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\bin\Debug\net8.0\AcademiaApp.Business.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\bin\Debug\net8.0\AcademiaApp.Business.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\bin\Debug\net8.0\AcademiaApp.Data.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\bin\Debug\net8.0\AcademiaApp.Models.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\bin\Debug\net8.0\AcademiaApp.Data.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\bin\Debug\net8.0\AcademiaApp.Models.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\AcademiaApp.Business.csproj.AssemblyReference.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\AcademiaApp.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\AcademiaApp.Business.AssemblyInfoInputs.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\AcademiaApp.Business.AssemblyInfo.cs
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\AcademiaApp.Business.csproj.CoreCompileInputs.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\Academia.808DF61B.Up2Date
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\AcademiaApp.Business.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\refint\AcademiaApp.Business.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\AcademiaApp.Business.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Parcial II\AcademiaApp\AcademiaApp.Business\obj\Debug\net8.0\ref\AcademiaApp.Business.dll
